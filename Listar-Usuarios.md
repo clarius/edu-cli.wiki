@@ -1,7 +1,3 @@
-
-
-### Listado de usuarios (alumnos, docentes, etc)
-
 Con este comando (-lu o --listusers) se pueden obtener un listado de los usuarios del sistema, filtrado por distintas variables.
 
 Ejemplos:
