@@ -8,3 +8,5 @@
 [[Listar Usuarios|Listar Usuarios]] 
 
 [[Eliminar Usuarios|Eliminar Usuarios]] 
+
+[[Resetar Password de Usuario|Resetar Password de Usuario]] 
