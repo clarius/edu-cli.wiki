@@ -3,10 +3,16 @@
 
 ### Usuarios
 
-[[Listar Usuarios|Listar Usuarios]] 
+[[Listar usuarios|Listar Usuarios]] 
 
-[[Eliminar Usuarios|Eliminar Usuarios]] 
+[[Eliminar usuarios|Eliminar Usuarios]] 
 
-[[Resetar Password de Usuario|Resetar Password de Usuario]] 
+[[Resetar Password de usuario|Resetar Password de Usuario]] 
 
-[[Ver Usuario o Grupo|Ver Usuario o Grupo]] 
+[[Ver usuario o grupo|Ver Usuario o Grupo]] 
+
+### Grupos y Equipos
+
+[[Listar miembros|Listar miembros]] 
+
+[[Ver usuario o grupo|Ver Usuario o Grupo]] 
