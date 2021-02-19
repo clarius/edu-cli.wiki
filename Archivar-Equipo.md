@@ -15,5 +15,7 @@ Tambien es posible especificar una lista de equipos a archivar:
 Por ejemplo, se podrian obtener todos los equipos del curso 2020 del nivel Primaria y archivar:
 
 **edu.exe -lg /level:primaria /type:clase /raw > equipos2020.txt**
+
 y luego:
+
 **edu.exe -at /file:equipos2020.txt /value:true**
