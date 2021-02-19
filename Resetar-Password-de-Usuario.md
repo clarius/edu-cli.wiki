@@ -5,3 +5,5 @@ Una vez verificada la veracidad del pedido de reseteo de password, se puede ejec
 *edu.exe -rp juan.perez /password:Office123*
 
 Esto asignara un nuevo password temporal 'Office123' (que debera ser cambiado al ingresar al sistema) al usuario juan.perez
+
+NOTA: este comando requiere credenciales (usuario y password) de Admnistrador, por lo que al ejecutarlo se abrira un navegador para ingersar las mismas.
