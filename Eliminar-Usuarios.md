@@ -1,7 +1,4 @@
 
-
-### Eliminar Usuarios (alumnos, docentes, etc)
-
 Con este comando (-du o --deleteusers) se eliminar del sistema a uno o mas usuarios.
 
 Ejemplos:
