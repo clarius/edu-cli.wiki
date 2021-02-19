@@ -15,4 +15,4 @@
 
 [[Listar miembros|Listar miembros]] 
 
-[[Ver usuario o grupo|Ver Usuario o Grupo]] 
+[[Ver informacion|Ver Usuario o Grupo]] 
