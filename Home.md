@@ -1,6 +1,9 @@
 
 ## Comandos Disponibles
 
+### General
+
+Los comandos soportan distintos tipos de [[salida de datos|Salida de datos]]. 
 ### Usuarios
 
 [[Listar|Listar Usuarios]] 
