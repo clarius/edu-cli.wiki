@@ -14,8 +14,12 @@ Los comandos soportan distintos tipos de [[salida de datos|Salida de datos]].
 
 [[Ver informacion|Ver Usuario o Grupo]] 
 
-### Grupos y Equipos
+### Grupos
 
 [[Listar miembros|Listar miembros]] 
 
 [[Ver informacion|Ver Usuario o Grupo]] 
+
+### Equipos
+
+[[Archivar|Archivar Equipo]] 
