@@ -8,6 +8,6 @@ Ejemplo:
 
 *edu.exe -gm artvis-6toa*
 
-Se puede utilizar el modificar **/raw** para obtener una salida "limpia" conteniendo los emails de los usuarios que puede ser utilizada como entrada de otro comando.
+Se puede utilizar el modificador **/raw** para obtener una salida "limpia" conteniendo los emails de los usuarios que puede ser utilizada como entrada de otro comando. Para mas informacion al respecto, ver [[Concatenar comandos|Concatenar comandos]].
 
 
